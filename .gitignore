@@ -1,0 +1,42 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Cairo/Scarb build outputs and general build dirs
+target/
+build/
+dist/
+
+# Logs and runtime files
+*.log
+logs/
+.tmp/
+tmp/
+.temp/
+
+# Python caches (in case of tooling/scripts)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node (if any tooling present)
+node_modules/
+
+# Env files
+.env
+.env.*
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+Icon?
+._*
